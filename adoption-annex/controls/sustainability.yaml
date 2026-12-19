@@ -1,0 +1,96 @@
+domain: sustainability
+title: Project sustainability
+version: 0.1.0
+controls:
+- id: SUS-001
+  title: Maintainer concentration
+  objective: Concentration and succession risk are recorded with a downstream plan.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage: []
+  assessment_method: Review contribution and release responsibility across recent
+    history.
+  expected_behaviour: Concentration and succession risk are recorded with a downstream
+    plan.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: SUS-002
+  title: Release continuity
+  objective: Release cadence and supported versions are understood.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage: []
+  assessment_method: Compare release history, support policies and compatibility guidance.
+  expected_behaviour: Release cadence and supported versions are understood.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: SUS-003
+  title: Issue and security response
+  objective: Responsiveness and remediation limitations inform adoption risk.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage: []
+  assessment_method: Review reported issues and documented responses without assuming
+    missing public reports mean safety.
+  expected_behaviour: Responsiveness and remediation limitations inform adoption risk.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: SUS-004
+  title: Governance and ownership
+  objective: Control over distribution and project governance is documented.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage: []
+  assessment_method: Identify repository, package and release ownership and decision
+    process.
+  expected_behaviour: Control over distribution and project governance is documented.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: SUS-005
+  title: Funding and dependencies
+  objective: Material commercial dependencies and discontinuation exposure are understood.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage: []
+  assessment_method: Identify funding model and critical external services.
+  expected_behaviour: Material commercial dependencies and discontinuation exposure
+    are understood.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: SUS-006
+  title: Fork and exit readiness
+  objective: The organisation can continue operating or exit if upstream disappears.
+  applicable_usage:
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Build from a pinned archive and identify downstream maintenance
+    and migration route.
+  expected_behaviour: The organisation can continue operating or exit if upstream
+    disappears.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.

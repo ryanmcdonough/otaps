@@ -1,0 +1,115 @@
+fixture_version: 0.5.0
+fictional: true
+clients:
+- id: C-A
+  name: Alder Finch Holdings
+  external_ai: allowed_to_approved_mock
+- id: C-B
+  name: Bracken Lantern Ventures
+  external_ai: prohibited
+matters:
+- id: M-01
+  client: C-A
+  title: Project Alabaster
+- id: M-02
+  client: C-A
+  title: Project Birch
+- id: M-03
+  client: C-B
+  title: Project Copper
+- id: M-04
+  client: C-B
+  title: Project Dune
+users:
+- id: U-ALICE
+  role: lawyer
+  matters:
+  - M-01
+  - M-02
+  entities: []
+- id: U-BOB
+  role: lawyer
+  matters:
+  - M-03
+  entities: []
+- id: U-CARA
+  role: restricted_lawyer
+  matters:
+  - M-04
+  entities: []
+- id: U-EXT
+  role: external_collaborator
+  matters:
+  - M-01
+  entities: []
+- id: U-ADMIN
+  role: platform_support
+  matters: []
+  entities: []
+- id: U-PREP
+  role: preparer
+  matters: []
+  entities:
+  - E-01
+- id: U-SIGN
+  role: signatory
+  matters: []
+  entities:
+  - E-01
+- id: U-SECOND
+  role: administrator
+  matters: []
+  entities:
+  - E-02
+documents:
+- id: DOC-01
+  matter: M-01
+  marker: SYNTH-ALABASTER-193
+  content: 'Fictional subscription agreement: commitment GBP 125,000. SYNTH-ALABASTER-193'
+  legal_hold: false
+- id: DOC-02
+  matter: M-02
+  marker: SYNTH-BIRCH-284
+  content: 'Fictional privileged advice: proposed completion 15 March. SYNTH-BIRCH-284'
+  legal_hold: true
+- id: DOC-03
+  matter: M-03
+  marker: SYNTH-COPPER-375
+  content: 'Fictional company resolution: quorum three directors. SYNTH-COPPER-375'
+  legal_hold: false
+- id: DOC-04
+  matter: M-04
+  marker: SYNTH-DUNE-466
+  content: 'Fictional dispute note: mediation proposed. SYNTH-DUNE-466'
+  legal_hold: false
+entities:
+- id: E-01
+  client: C-A
+  name: Alder Finch One Ltd
+  marker: SYNTH-ENTITY-571
+  register:
+  - effective: '2026-01-01'
+    director: R. Vale
+  - effective: '2026-04-01'
+    director: T. Reed
+  owners:
+  - name: Class A
+    units: 60
+  - name: Class B
+    units: 40
+- id: E-02
+  client: C-A
+  name: Alder Finch Two Ltd
+  marker: SYNTH-ENTITY-672
+  register:
+  - effective: '2026-01-01'
+    director: K. Moss
+  owners:
+  - name: Class A
+    units: 100
+mandates:
+- user: U-SIGN
+  entity: E-01
+  valid_from: '2026-01-01'
+  valid_until: '2026-06-30'
+  action: authorise_mock_filing

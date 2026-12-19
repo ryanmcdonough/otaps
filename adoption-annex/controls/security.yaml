@@ -1,0 +1,189 @@
+domain: security
+title: Security posture
+version: 0.1.0
+controls:
+- id: SEC-001
+  title: Identity and sessions
+  objective: Authentication fails closed and expired or revoked sessions cannot access
+    protected data.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U2
+  - U3
+  - U4
+  assessment_method: Exercise valid and invalid sign-in, expiry, logout and revoked
+    identities.
+  expected_behaviour: Authentication fails closed and expired or revoked sessions
+    cannot access protected data.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: SEC-002
+  title: Server-side authorisation
+  objective: Every protected action checks server-side permissions independent of
+    UI.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U2
+  - U3
+  - U4
+  assessment_method: Use separate synthetic roles to attempt actions not granted to
+    them.
+  expected_behaviour: Every protected action checks server-side permissions independent
+    of UI.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: SEC-003
+  title: Privileged access
+  objective: Access is justified, limited, recorded and revoked; approval follows
+    policy.
+  applicable_usage:
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Request temporary support access to a synthetic matter and revoke
+    it.
+  expected_behaviour: Access is justified, limited, recorded and revoked; approval
+    follows policy.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: SEC-004
+  title: Secrets management
+  objective: No live secrets are embedded; credentials are supplied and rotated through
+    approved mechanisms.
+  applicable_usage:
+  - U0
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  assessment_method: Inspect configuration, history and artefacts for synthetic or
+    exposed secrets using approved scanning.
+  expected_behaviour: No live secrets are embedded; credentials are supplied and rotated
+    through approved mechanisms.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: SEC-005
+  title: Transport and storage protection
+  objective: Sensitive data paths and storage use organisation-approved protection.
+  applicable_usage:
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U2
+  - U3
+  - U4
+  assessment_method: Check encryption settings and connections in the intended environment.
+  expected_behaviour: Sensitive data paths and storage use organisation-approved protection.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: SEC-006
+  title: Untrusted input and files
+  objective: Processing is constrained with clear rejection, safe handling and resource
+    limits.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Submit harmless malformed documents and inputs to approved local
+    interfaces.
+  expected_behaviour: Processing is constrained with clear rejection, safe handling
+    and resource limits.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: SEC-007
+  title: Dependency vulnerabilities
+  objective: No unresolved unacceptable vulnerabilities affect the deployment; remediation
+    is tracked.
+  applicable_usage:
+  - U0
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  assessment_method: Review dependency scan results against deployed versions and
+    validate reachability where possible.
+  expected_behaviour: No unresolved unacceptable vulnerabilities affect the deployment;
+    remediation is tracked.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: SEC-008
+  title: Supply chain integrity
+  objective: Inputs are pinned or verified and release provenance is understood.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Trace packages, build inputs, release artefacts and update sources.
+  expected_behaviour: Inputs are pinned or verified and release provenance is understood.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: SEC-009
+  title: Security monitoring and incidents
+  objective: Events are attributable, monitored and actionable without leaking confidential
+    contents.
+  applicable_usage:
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Simulate a denied access event and follow response runbook.
+  expected_behaviour: Events are attributable, monitored and actionable without leaking
+    confidential contents.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: SEC-010
+  title: Disclosure and patching
+  objective: A practical private reporting and patch process is documented.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage: []
+  assessment_method: Review reporting route and historical patch or downstream remediation
+    plan.
+  expected_behaviour: A practical private reporting and patch process is documented.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.

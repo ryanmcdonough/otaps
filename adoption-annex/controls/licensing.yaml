@@ -1,0 +1,124 @@
+domain: licensing
+title: Licensing and intellectual property
+version: 0.1.0
+controls:
+- id: LIC-001
+  title: Primary licence and source rights
+  objective: Rights for the proposed use are established or qualified review resolves
+    uncertainty.
+  applicable_usage:
+  - U0
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage:
+  - U0
+  - U1
+  - U2
+  - U3
+  - U4
+  assessment_method: Inspect licence file, source notices and version-specific terms.
+  expected_behaviour: Rights for the proposed use are established or qualified review
+    resolves uncertainty.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: LIC-002
+  title: Dependency and asset licences
+  objective: Material third-party terms are identified and incompatible terms resolved.
+  applicable_usage:
+  - U0
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  assessment_method: Inventory package, font, dataset and asset licences.
+  expected_behaviour: Material third-party terms are identified and incompatible terms
+    resolved.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: LIC-003
+  title: Modification and network use
+  objective: Relevant obligations are understood, assigned and compatible with the
+    intended model.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  assessment_method: Document modification, hosting, network access and distribution
+    arrangements for legal review.
+  expected_behaviour: Relevant obligations are understood, assigned and compatible
+    with the intended model.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: LIC-004
+  title: External collaboration and distribution
+  objective: Proposed external use is approved or restricted to permitted modes.
+  applicable_usage:
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Review client access, delivery and redistribution scenarios against
+    licensed terms.
+  expected_behaviour: Proposed external use is approved or restricted to permitted
+    modes.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: LIC-005
+  title: AI model and provider terms
+  objective: Applicable terms allow the intended use and obligations can be met.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage:
+  - U2
+  - U3
+  - U4
+  assessment_method: Identify model weights, provider terms and usage restrictions
+    for intended processing.
+  expected_behaviour: Applicable terms allow the intended use and obligations can
+    be met.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: LIC-006
+  title: Attribution and provenance
+  objective: Required notices can be preserved and substantial unresolved provenance
+    concerns are addressed.
+  applicable_usage:
+  - U0
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  assessment_method: Review notices, contributor arrangements and material provenance
+    gaps.
+  expected_behaviour: Required notices can be preserved and substantial unresolved
+    provenance concerns are addressed.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.

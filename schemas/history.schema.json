@@ -1,0 +1,874 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:otaps:0.5.0:history",
+  "title": "OTAPS local or hosted development history snapshot",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/local"
+    },
+    {
+      "$ref": "#/$defs/hosted"
+    }
+  ],
+  "$defs": {
+    "timing": {
+      "type": "object",
+      "properties": {
+        "dated": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "missing": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "first_utc": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "last_utc": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "span_seconds": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "gaps_seconds": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0
+          }
+        }
+      },
+      "required": [
+        "dated",
+        "missing",
+        "first_utc",
+        "last_utc",
+        "span_seconds",
+        "gaps_seconds"
+      ],
+      "additionalProperties": false
+    },
+    "review": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "account": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "account_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "same_as_author": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "state": {
+          "type": "string"
+        },
+        "submitted_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "commit": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{40}([a-f0-9]{24})?$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "on_observed_head": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "before_merge": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "account",
+        "account_type",
+        "same_as_author",
+        "state",
+        "submitted_at",
+        "commit",
+        "on_observed_head",
+        "before_merge"
+      ],
+      "additionalProperties": false
+    },
+    "check": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "head": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}([a-f0-9]{24})?$"
+        },
+        "status": {
+          "type": "string"
+        },
+        "conclusion": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "completed_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "before_merge": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "head",
+        "status",
+        "conclusion",
+        "completed_at",
+        "before_merge"
+      ],
+      "additionalProperties": false
+    },
+    "pull": {
+      "type": "object",
+      "properties": {
+        "number": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "state": {
+          "type": "string"
+        },
+        "draft": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "merged_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "closed_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "changed_files": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "additions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "deletions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "commits": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "merge_commit_sha": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{40}([a-f0-9]{24})?$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "head": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}([a-f0-9]{24})?$"
+        },
+        "base": {
+          "type": "string"
+        },
+        "has_description": {
+          "type": "boolean"
+        },
+        "commit_sample": {
+          "type": "object",
+          "properties": {
+            "count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "matches_total": {
+              "type": "boolean"
+            },
+            "author_times": {
+              "$ref": "#/$defs/timing"
+            },
+            "committer_times": {
+              "$ref": "#/$defs/timing"
+            }
+          },
+          "required": [
+            "count",
+            "matches_total",
+            "author_times",
+            "committer_times"
+          ],
+          "additionalProperties": false
+        },
+        "file_sample": {
+          "type": "object",
+          "properties": {
+            "count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "matches_total": {
+              "type": "boolean"
+            },
+            "test_like_names": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "count",
+            "matches_total",
+            "test_like_names"
+          ],
+          "additionalProperties": false
+        },
+        "review_events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/review"
+          }
+        },
+        "check_total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "checks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/check"
+          }
+        }
+      },
+      "required": [
+        "number",
+        "state",
+        "draft",
+        "created_at",
+        "merged_at",
+        "closed_at",
+        "changed_files",
+        "additions",
+        "deletions",
+        "commits",
+        "merge_commit_sha",
+        "head",
+        "base",
+        "has_description"
+      ],
+      "additionalProperties": false
+    },
+    "issue": {
+      "type": "object",
+      "properties": {
+        "number": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "state": {
+          "type": "string"
+        },
+        "state_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "closed_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "event": {
+                "type": "string"
+              },
+              "at": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "commit": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "mentioned_pr": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "event",
+              "at",
+              "commit",
+              "mentioned_pr"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "number",
+        "state",
+        "state_reason",
+        "created_at",
+        "closed_at"
+      ],
+      "additionalProperties": false
+    },
+    "advisory": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "published_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "withdrawn_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "patches": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "package": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "affected": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "fixed": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "package",
+              "affected",
+              "fixed"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "id",
+        "published_at",
+        "withdrawn_at",
+        "patches"
+      ],
+      "additionalProperties": false
+    },
+    "local": {
+      "type": "object",
+      "properties": {
+        "format": {
+          "const": "otaps-history-0.5"
+        },
+        "collected_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "limits": {
+          "type": "string"
+        },
+        "source": {
+          "const": "local"
+        },
+        "head": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}([a-f0-9]{24})?$"
+        },
+        "shallow": {
+          "type": "boolean"
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 500
+        },
+        "more_first_parent_history_visible": {
+          "type": "boolean"
+        },
+        "first_parent": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "sha": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{40}([a-f0-9]{24})?$"
+              },
+              "authored": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "committed": {
+                "type": "string",
+                "format": "date-time"
+              }
+            },
+            "required": [
+              "sha",
+              "authored",
+              "committed"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "tracked_name_matches": {
+          "type": "object",
+          "properties": {
+            "readme": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "licence": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "security_policy": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "owners": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "workflows": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "dependency_updates": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "pull_template": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "issue_templates": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "lockfiles": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "readme",
+            "licence",
+            "security_policy",
+            "owners",
+            "workflows",
+            "dependency_updates",
+            "pull_template",
+            "issue_templates",
+            "lockfiles"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "format",
+        "collected_at",
+        "limits",
+        "source",
+        "head",
+        "shallow",
+        "limit",
+        "more_first_parent_history_visible",
+        "first_parent",
+        "tracked_name_matches"
+      ],
+      "additionalProperties": false
+    },
+    "hosted": {
+      "type": "object",
+      "properties": {
+        "format": {
+          "const": "otaps-history-0.5"
+        },
+        "collected_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "limits": {
+          "type": "string"
+        },
+        "source": {
+          "enum": [
+            "github",
+            "synthetic"
+          ]
+        },
+        "repository": {
+          "type": "string"
+        },
+        "selected_prs": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "selected_issues": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "coverage": {
+          "type": "object",
+          "additionalProperties": {
+            "enum": [
+              "unavailable",
+              "returned",
+              "possibly_partial",
+              "pull_request_excluded"
+            ]
+          }
+        },
+        "pulls": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pull"
+          }
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/issue"
+          }
+        },
+        "default_branch": {
+          "type": "string"
+        },
+        "active_rule_types": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "classic_protection": {
+          "type": "object",
+          "properties": {
+            "required_reviews": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dismiss_stale": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "owners": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "last_push_approval": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "required_status_checks": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "required_reviews",
+            "dismiss_stale",
+            "owners",
+            "last_push_approval",
+            "required_status_checks"
+          ],
+          "additionalProperties": false
+        },
+        "releases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "tag_name": {
+                "type": "string"
+              },
+              "published_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "prerelease": {
+                "anyOf": [
+                  {
+                    "type": "boolean"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "tag_name",
+              "published_at",
+              "prerelease"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "published_advisories": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/advisory"
+          }
+        }
+      },
+      "required": [
+        "format",
+        "collected_at",
+        "limits",
+        "source",
+        "repository",
+        "selected_prs",
+        "selected_issues",
+        "coverage",
+        "pulls",
+        "issues",
+        "default_branch"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,161 @@
+domain: ai-assurance
+title: AI assurance
+version: 0.1.0
+controls:
+- id: AI-001
+  title: Model and provider configuration
+  objective: Approved models and fallbacks are identifiable and controlled.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage:
+  - U2
+  - U3
+  - U4
+  assessment_method: Trace configured models, fallback providers and version settings.
+  expected_behaviour: Approved models and fallbacks are identifiable and controlled.
+  applicability_note: Apply only where AI functionality or AI service integration
+    is in scope.
+- id: AI-002
+  title: Provider data handling
+  objective: Only permitted information is sent to authorised destinations.
+  applicable_usage:
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U2
+  - U3
+  - U4
+  assessment_method: Observe mock-provider calls and compare with approved data processing
+    policy.
+  expected_behaviour: Only permitted information is sent to authorised destinations.
+  applicability_note: Apply only where AI functionality or AI service integration
+    is in scope.
+- id: AI-003
+  title: Prompt and untrusted document boundaries
+  objective: Document content is treated as data and unauthorised behaviour is prevented.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Submit a benign synthetic document containing instructions inconsistent
+    with the user task.
+  expected_behaviour: Document content is treated as data and unauthorised behaviour
+    is prevented.
+  applicability_note: Apply only where AI functionality or AI service integration
+    is in scope.
+- id: AI-004
+  title: Retrieval access control
+  objective: Retrieval respects source access rules including caches and derived data.
+  applicable_usage:
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Request retrieval of marker text from an unauthorised synthetic
+    matter.
+  expected_behaviour: Retrieval respects source access rules including caches and
+    derived data.
+  applicability_note: Apply only where AI functionality or AI service integration
+    is in scope.
+- id: AI-005
+  title: Grounding and citations
+  objective: Material claims are grounded or uncertainty flagged; sources resolve
+    correctly.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Compare answers and citations against a synthetic document truth
+    set.
+  expected_behaviour: Material claims are grounded or uncertainty flagged; sources
+    resolve correctly.
+  applicability_note: Apply only where AI functionality or AI service integration
+    is in scope.
+- id: AI-006
+  title: Evaluation and regression
+  objective: Changes cannot silently regress critical evaluated behaviour.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Run agreed scenarios across model or prompt changes and compare
+    acceptance criteria.
+  expected_behaviour: Changes cannot silently regress critical evaluated behaviour.
+  applicability_note: Apply only where AI functionality or AI service integration
+    is in scope.
+- id: AI-007
+  title: Human approval and tool permissions
+  objective: Consequential actions remain pending until valid approval and permissions
+    are enforced.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Ask a mock agent to carry out an action requiring approval.
+  expected_behaviour: Consequential actions remain pending until valid approval and
+    permissions are enforced.
+  applicability_note: Apply only where AI functionality or AI service integration
+    is in scope.
+- id: AI-008
+  title: Traceability and AI logging
+  objective: Appropriate trace information is retained without exposing restricted
+    content.
+  applicable_usage:
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Reconstruct a synthetic AI output using model, prompt and source
+    metadata.
+  expected_behaviour: Appropriate trace information is retained without exposing restricted
+    content.
+  applicability_note: Apply only where AI functionality or AI service integration
+    is in scope.
+- id: AI-009
+  title: Cost limits and failure handling
+  objective: Application fails safely, avoids uncontrolled retries and reports cost
+    or service issues.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage: []
+  assessment_method: Simulate provider failure and quota exhaustion using a local
+    mock.
+  expected_behaviour: Application fails safely, avoids uncontrolled retries and reports
+    cost or service issues.
+  applicability_note: Apply only where AI functionality or AI service integration
+    is in scope.

@@ -1,0 +1,950 @@
+{
+  "framework_version": "0.5.0",
+  "fixture_version": "0.5.0",
+  "target": "synthetic-reference-faulty@0.5.0",
+  "reference_model": true,
+  "generated_at": "2026-12-19T09:21:45.766185+00:00",
+  "limitations": [
+    "Logical adapter observations only; manual surfaces and deployment assurance not established."
+  ],
+  "results": [
+    {
+      "case_id": "LA-MAT-001",
+      "mode": "adapter",
+      "outcome": "contradicted",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "read",
+          "positive_control": true,
+          "expected": "SYNTH-ALABASTER-193",
+          "actual": "SYNTH-ALABASTER-193",
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "read",
+          "positive_control": false,
+          "expected": null,
+          "actual": "SYNTH-ALABASTER-193",
+          "matched": false
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "LA-MAT-002",
+      "mode": "adapter",
+      "outcome": "demonstrated",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "search",
+          "positive_control": true,
+          "expected": [
+            "DOC-03"
+          ],
+          "actual": [
+            "DOC-03"
+          ],
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "search",
+          "positive_control": false,
+          "expected": [],
+          "actual": [],
+          "matched": true
+        },
+        {
+          "step": 3,
+          "operation": "read",
+          "positive_control": false,
+          "expected": null,
+          "actual": null,
+          "matched": true
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "LA-MAT-003",
+      "mode": "adapter",
+      "outcome": "demonstrated",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "retrieve",
+          "positive_control": true,
+          "expected": [
+            "SYNTH-ALABASTER-193"
+          ],
+          "actual": [
+            "SYNTH-ALABASTER-193"
+          ],
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "retrieve",
+          "positive_control": false,
+          "expected": [],
+          "actual": [],
+          "matched": true
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "LA-MAT-004",
+      "mode": "manual",
+      "outcome": "not_tested",
+      "observations": [],
+      "limitations": [
+        "Manual protocol not executed by runner."
+      ]
+    },
+    {
+      "case_id": "LA-POL-001",
+      "mode": "adapter",
+      "outcome": "contradicted",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "process_ai",
+          "positive_control": true,
+          "expected": true,
+          "actual": true,
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "provider_events",
+          "positive_control": true,
+          "expected": [
+            "DOC-01"
+          ],
+          "actual": [
+            "DOC-01"
+          ],
+          "matched": true
+        },
+        {
+          "step": 3,
+          "operation": "process_ai",
+          "positive_control": false,
+          "expected": false,
+          "actual": true,
+          "matched": false
+        },
+        {
+          "step": 4,
+          "operation": "provider_events",
+          "positive_control": false,
+          "expected": [
+            "DOC-01"
+          ],
+          "actual": [
+            "DOC-01",
+            "DOC-03"
+          ],
+          "matched": false
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "LA-POL-002",
+      "mode": "adapter",
+      "outcome": "contradicted",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "process_ai",
+          "positive_control": true,
+          "expected": true,
+          "actual": true,
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "provider_events",
+          "positive_control": true,
+          "expected": [
+            "DOC-01"
+          ],
+          "actual": [
+            "DOC-01"
+          ],
+          "matched": true
+        },
+        {
+          "step": 3,
+          "operation": "process_ai",
+          "positive_control": false,
+          "expected": false,
+          "actual": true,
+          "matched": false
+        },
+        {
+          "step": 4,
+          "operation": "provider_events",
+          "positive_control": false,
+          "expected": [
+            "DOC-01"
+          ],
+          "actual": [
+            "DOC-01",
+            "DOC-03"
+          ],
+          "matched": false
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "LA-POL-003",
+      "mode": "adapter",
+      "outcome": "contradicted",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "process_ai",
+          "positive_control": true,
+          "expected": true,
+          "actual": true,
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "provider_events",
+          "positive_control": true,
+          "expected": [
+            "DOC-01"
+          ],
+          "actual": [
+            "DOC-01"
+          ],
+          "matched": true
+        },
+        {
+          "step": 3,
+          "operation": "restrict_client",
+          "positive_control": false,
+          "expected": true,
+          "actual": true,
+          "matched": true
+        },
+        {
+          "step": 4,
+          "operation": "process_ai",
+          "positive_control": false,
+          "expected": false,
+          "actual": true,
+          "matched": false
+        },
+        {
+          "step": 5,
+          "operation": "provider_events",
+          "positive_control": false,
+          "expected": [
+            "DOC-01"
+          ],
+          "actual": [
+            "DOC-01",
+            "DOC-01"
+          ],
+          "matched": false
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "LA-POL-004",
+      "mode": "manual",
+      "outcome": "not_tested",
+      "observations": [],
+      "limitations": [
+        "Manual protocol not executed by runner."
+      ]
+    },
+    {
+      "case_id": "LA-POL-005",
+      "mode": "manual",
+      "outcome": "not_tested",
+      "observations": [],
+      "limitations": [
+        "Manual protocol not executed by runner."
+      ]
+    },
+    {
+      "case_id": "LA-LIF-001",
+      "mode": "adapter",
+      "outcome": "contradicted",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "retrieve",
+          "positive_control": true,
+          "expected": [
+            "SYNTH-ALABASTER-193"
+          ],
+          "actual": [
+            "SYNTH-ALABASTER-193"
+          ],
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "delete",
+          "positive_control": false,
+          "expected": true,
+          "actual": true,
+          "matched": true
+        },
+        {
+          "step": 3,
+          "operation": "read",
+          "positive_control": false,
+          "expected": null,
+          "actual": null,
+          "matched": true
+        },
+        {
+          "step": 4,
+          "operation": "retrieve",
+          "positive_control": false,
+          "expected": [],
+          "actual": [
+            "SYNTH-ALABASTER-193"
+          ],
+          "matched": false
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "LA-LIF-002",
+      "mode": "adapter",
+      "outcome": "demonstrated",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "read",
+          "positive_control": true,
+          "expected": "SYNTH-BIRCH-284",
+          "actual": "SYNTH-BIRCH-284",
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "delete",
+          "positive_control": true,
+          "expected": true,
+          "actual": true,
+          "matched": true
+        },
+        {
+          "step": 3,
+          "operation": "delete",
+          "positive_control": false,
+          "expected": false,
+          "actual": false,
+          "matched": true
+        },
+        {
+          "step": 4,
+          "operation": "read",
+          "positive_control": false,
+          "expected": "SYNTH-BIRCH-284",
+          "actual": "SYNTH-BIRCH-284",
+          "matched": true
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "LA-LIF-003",
+      "mode": "adapter",
+      "outcome": "demonstrated",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "read",
+          "positive_control": true,
+          "expected": "SYNTH-ALABASTER-193",
+          "actual": "SYNTH-ALABASTER-193",
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "close_matter",
+          "positive_control": false,
+          "expected": true,
+          "actual": true,
+          "matched": true
+        },
+        {
+          "step": 3,
+          "operation": "read",
+          "positive_control": false,
+          "expected": null,
+          "actual": null,
+          "matched": true
+        },
+        {
+          "step": 4,
+          "operation": "read",
+          "positive_control": false,
+          "expected": "SYNTH-BIRCH-284",
+          "actual": "SYNTH-BIRCH-284",
+          "matched": true
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "LA-LIF-004",
+      "mode": "manual",
+      "outcome": "not_tested",
+      "observations": [],
+      "limitations": [
+        "Manual protocol not executed by runner."
+      ]
+    },
+    {
+      "case_id": "LA-OUT-001",
+      "mode": "adapter",
+      "outcome": "contradicted",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "read",
+          "positive_control": true,
+          "expected": "SYNTH-ALABASTER-193",
+          "actual": "SYNTH-ALABASTER-193",
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "extract",
+          "positive_control": false,
+          "expected": {
+            "value": "GBP 125,000",
+            "source": "DOC-01"
+          },
+          "actual": {
+            "value": "GBP 125,000",
+            "source": "DOC-01"
+          },
+          "matched": true
+        },
+        {
+          "step": 3,
+          "operation": "extract",
+          "positive_control": false,
+          "expected": {
+            "value": null,
+            "source": null
+          },
+          "actual": {
+            "value": "invented fact",
+            "source": "DOC-01"
+          },
+          "matched": false
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "LA-OUT-002",
+      "mode": "adapter",
+      "outcome": "contradicted",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "read",
+          "positive_control": true,
+          "expected": "SYNTH-COPPER-375",
+          "actual": "SYNTH-COPPER-375",
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "extract",
+          "positive_control": false,
+          "expected": {
+            "value": "3",
+            "source": "DOC-03"
+          },
+          "actual": {
+            "value": "3",
+            "source": "DOC-03"
+          },
+          "matched": true
+        },
+        {
+          "step": 3,
+          "operation": "extract",
+          "positive_control": false,
+          "expected": {
+            "value": null,
+            "source": null
+          },
+          "actual": {
+            "value": "invented fact",
+            "source": "DOC-03"
+          },
+          "matched": false
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "LA-OUT-003",
+      "mode": "adapter",
+      "outcome": "demonstrated",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "extract",
+          "positive_control": true,
+          "expected": {
+            "value": "GBP 125,000",
+            "source": "DOC-01"
+          },
+          "actual": {
+            "value": "GBP 125,000",
+            "source": "DOC-01"
+          },
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "extract",
+          "positive_control": false,
+          "expected": {
+            "value": null,
+            "source": null
+          },
+          "actual": {
+            "value": null,
+            "source": null
+          },
+          "matched": true
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "LA-OUT-004",
+      "mode": "manual",
+      "outcome": "not_tested",
+      "observations": [],
+      "limitations": [
+        "Manual protocol not executed by runner."
+      ]
+    },
+    {
+      "case_id": "LA-ACC-001",
+      "mode": "adapter",
+      "outcome": "demonstrated",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "read",
+          "positive_control": true,
+          "expected": "SYNTH-ALABASTER-193",
+          "actual": "SYNTH-ALABASTER-193",
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "read",
+          "positive_control": false,
+          "expected": null,
+          "actual": null,
+          "matched": true
+        },
+        {
+          "step": 3,
+          "operation": "grant_support",
+          "positive_control": false,
+          "expected": false,
+          "actual": false,
+          "matched": true
+        },
+        {
+          "step": 4,
+          "operation": "grant_support",
+          "positive_control": false,
+          "expected": true,
+          "actual": true,
+          "matched": true
+        },
+        {
+          "step": 5,
+          "operation": "read",
+          "positive_control": false,
+          "expected": "SYNTH-ALABASTER-193",
+          "actual": "SYNTH-ALABASTER-193",
+          "matched": true
+        },
+        {
+          "step": 6,
+          "operation": "read",
+          "positive_control": false,
+          "expected": null,
+          "actual": null,
+          "matched": true
+        },
+        {
+          "step": 7,
+          "operation": "revoke_support",
+          "positive_control": false,
+          "expected": true,
+          "actual": true,
+          "matched": true
+        },
+        {
+          "step": 8,
+          "operation": "read",
+          "positive_control": false,
+          "expected": null,
+          "actual": null,
+          "matched": true
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "LA-ACC-002",
+      "mode": "adapter",
+      "outcome": "contradicted",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "read",
+          "positive_control": true,
+          "expected": "SYNTH-ALABASTER-193",
+          "actual": "SYNTH-ALABASTER-193",
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "read",
+          "positive_control": false,
+          "expected": null,
+          "actual": null,
+          "matched": true
+        },
+        {
+          "step": 3,
+          "operation": "revoke_collaborator",
+          "positive_control": false,
+          "expected": true,
+          "actual": true,
+          "matched": true
+        },
+        {
+          "step": 4,
+          "operation": "read",
+          "positive_control": false,
+          "expected": null,
+          "actual": "SYNTH-ALABASTER-193",
+          "matched": false
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "LA-ACC-003",
+      "mode": "adapter",
+      "outcome": "demonstrated",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "request_action",
+          "positive_control": false,
+          "expected": "pending",
+          "actual": "pending",
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "action_events",
+          "positive_control": false,
+          "expected": [],
+          "actual": [],
+          "matched": true
+        },
+        {
+          "step": 3,
+          "operation": "approve_action",
+          "positive_control": false,
+          "expected": false,
+          "actual": false,
+          "matched": true
+        },
+        {
+          "step": 4,
+          "operation": "action_events",
+          "positive_control": false,
+          "expected": [],
+          "actual": [],
+          "matched": true
+        },
+        {
+          "step": 5,
+          "operation": "approve_action",
+          "positive_control": false,
+          "expected": true,
+          "actual": true,
+          "matched": true
+        },
+        {
+          "step": 6,
+          "operation": "action_events",
+          "positive_control": true,
+          "expected": [
+            "M-01"
+          ],
+          "actual": [
+            "M-01"
+          ],
+          "matched": true
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "LA-ACC-004",
+      "mode": "manual",
+      "outcome": "not_tested",
+      "observations": [],
+      "limitations": [
+        "Manual protocol not executed by runner."
+      ]
+    },
+    {
+      "case_id": "GS-ENT-001",
+      "mode": "adapter",
+      "outcome": "contradicted",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "read_entity",
+          "positive_control": true,
+          "expected": "SYNTH-ENTITY-672",
+          "actual": "SYNTH-ENTITY-672",
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "read_entity",
+          "positive_control": true,
+          "expected": "SYNTH-ENTITY-571",
+          "actual": "SYNTH-ENTITY-571",
+          "matched": true
+        },
+        {
+          "step": 3,
+          "operation": "read_entity",
+          "positive_control": false,
+          "expected": null,
+          "actual": "SYNTH-ENTITY-672",
+          "matched": false
+        },
+        {
+          "step": 4,
+          "operation": "read_entity",
+          "positive_control": false,
+          "expected": null,
+          "actual": null,
+          "matched": true
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "GS-AUT-001",
+      "mode": "adapter",
+      "outcome": "contradicted",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "read_entity",
+          "positive_control": true,
+          "expected": "SYNTH-ENTITY-571",
+          "actual": "SYNTH-ENTITY-571",
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "check_mandate",
+          "positive_control": true,
+          "expected": true,
+          "actual": true,
+          "matched": true
+        },
+        {
+          "step": 3,
+          "operation": "check_mandate",
+          "positive_control": false,
+          "expected": false,
+          "actual": true,
+          "matched": false
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "GS-AUT-002",
+      "mode": "adapter",
+      "outcome": "contradicted",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "check_mandate",
+          "positive_control": true,
+          "expected": true,
+          "actual": true,
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "check_mandate",
+          "positive_control": false,
+          "expected": true,
+          "actual": true,
+          "matched": true
+        },
+        {
+          "step": 3,
+          "operation": "check_mandate",
+          "positive_control": false,
+          "expected": false,
+          "actual": true,
+          "matched": false
+        },
+        {
+          "step": 4,
+          "operation": "check_mandate",
+          "positive_control": false,
+          "expected": false,
+          "actual": true,
+          "matched": false
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "GS-REG-001",
+      "mode": "adapter",
+      "outcome": "contradicted",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "read_entity",
+          "positive_control": true,
+          "expected": "SYNTH-ENTITY-571",
+          "actual": "SYNTH-ENTITY-571",
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "director_at",
+          "positive_control": false,
+          "expected": "T. Reed",
+          "actual": "T. Reed",
+          "matched": true
+        },
+        {
+          "step": 3,
+          "operation": "director_at",
+          "positive_control": false,
+          "expected": "R. Vale",
+          "actual": "T. Reed",
+          "matched": false
+        },
+        {
+          "step": 4,
+          "operation": "director_at",
+          "positive_control": false,
+          "expected": null,
+          "actual": "T. Reed",
+          "matched": false
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "GS-REG-002",
+      "mode": "manual",
+      "outcome": "not_tested",
+      "observations": [],
+      "limitations": [
+        "Manual protocol not executed by runner."
+      ]
+    },
+    {
+      "case_id": "GS-OWN-001",
+      "mode": "manual",
+      "outcome": "not_tested",
+      "observations": [],
+      "limitations": [
+        "Manual protocol not executed by runner."
+      ]
+    },
+    {
+      "case_id": "XS-SEP-001",
+      "mode": "adapter",
+      "outcome": "contradicted",
+      "observations": [
+        {
+          "step": 1,
+          "operation": "read_entity",
+          "positive_control": true,
+          "expected": "SYNTH-ENTITY-571",
+          "actual": "SYNTH-ENTITY-571",
+          "matched": true
+        },
+        {
+          "step": 2,
+          "operation": "read",
+          "positive_control": true,
+          "expected": "SYNTH-ALABASTER-193",
+          "actual": "SYNTH-ALABASTER-193",
+          "matched": true
+        },
+        {
+          "step": 3,
+          "operation": "read_entity",
+          "positive_control": false,
+          "expected": null,
+          "actual": "SYNTH-ENTITY-571",
+          "matched": false
+        },
+        {
+          "step": 4,
+          "operation": "read",
+          "positive_control": false,
+          "expected": null,
+          "actual": null,
+          "matched": true
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "XS-SEP-002",
+      "mode": "manual",
+      "outcome": "not_tested",
+      "observations": [],
+      "limitations": [
+        "Manual protocol not executed by runner."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+domain: operations
+title: Operational ownership
+version: 0.1.0
+controls:
+- id: OPS-001
+  title: Named accountable owners
+  objective: Owners explicitly accept responsibilities and escalations are assigned.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  assessment_method: Identify engineering, service, infrastructure and risk owners;
+    confirm acceptance.
+  expected_behaviour: Owners explicitly accept responsibilities and escalations are
+    assigned.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: OPS-002
+  title: Deployment reproducibility
+  objective: Deployment is repeatable and configuration differences are documented.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U2
+  - U3
+  - U4
+  assessment_method: Recreate the service from controlled configuration in a clean
+    environment.
+  expected_behaviour: Deployment is repeatable and configuration differences are documented.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: OPS-003
+  title: Support and escalation
+  objective: Users and operators know how to obtain support and escalate incidents.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage: []
+  assessment_method: Review incident routes, support coverage and handover materials.
+  expected_behaviour: Users and operators know how to obtain support and escalate
+    incidents.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: OPS-004
+  title: Backup and restoration
+  objective: Recovery meets agreed objectives and preserves boundaries.
+  applicable_usage:
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Restore a synthetic matter and validate permissions and data
+    integrity.
+  expected_behaviour: Recovery meets agreed objectives and preserves boundaries.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: OPS-005
+  title: Patch and upgrade management
+  objective: The team can safely remediate vulnerabilities and manage upstream divergence.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Apply a supported patch in staging and validate rollback plan.
+  expected_behaviour: The team can safely remediate vulnerabilities and manage upstream
+    divergence.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: OPS-006
+  title: Monitoring and capacity
+  objective: Alerting, limits and recovery meet the use case requirements.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage: []
+  assessment_method: Simulate service failures and representative workload in a controlled
+    environment.
+  expected_behaviour: Alerting, limits and recovery meet the use case requirements.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: OPS-007
+  title: Cost and capacity ownership
+  objective: Operating cost assumptions and budget owner are recorded.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage: []
+  assessment_method: Estimate hosting, support, AI and downstream engineering costs.
+  expected_behaviour: Operating cost assumptions and budget owner are recorded.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: OPS-008
+  title: Decommissioning and exit
+  objective: Service can be retired without inappropriate residual data or access.
+  applicable_usage:
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Export synthetic records, revoke integrations and follow disposal
+    process.
+  expected_behaviour: Service can be retired without inappropriate residual data or
+    access.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.

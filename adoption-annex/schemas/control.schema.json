@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:oslta:0.1.0:control",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(FUN|ENG|SEC|LIC|SUS|LEG|OPS|AI)-[0-9]{3}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "objective": {
+      "type": "string",
+      "minLength": 1
+    },
+    "applicable_usage": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "U0",
+          "U1",
+          "U2",
+          "U3",
+          "U4"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "minimum_evidence": {
+      "enum": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    "blocking_usage": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "U0",
+          "U1",
+          "U2",
+          "U3",
+          "U4"
+        ]
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "assessment_method": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expected_behaviour": {
+      "type": "string",
+      "minLength": 1
+    },
+    "applicability_note": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "objective",
+    "applicable_usage",
+    "minimum_evidence",
+    "blocking_usage",
+    "assessment_method",
+    "expected_behaviour",
+    "applicability_note"
+  ]
+}

@@ -1,0 +1,106 @@
+domain: functional
+title: Functional suitability
+version: 0.1.0
+controls:
+- id: FUN-001
+  title: Workflow fit
+  objective: Required steps complete and outputs meet documented acceptance criteria.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Execute representative matter workflows with expected inputs
+    and outputs.
+  expected_behaviour: Required steps complete and outputs meet documented acceptance
+    criteria.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: FUN-002
+  title: Accuracy and completeness
+  objective: Material errors and omissions remain within agreed thresholds and can
+    be detected.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Compare outputs with independently prepared ground truth including
+    omissions.
+  expected_behaviour: Material errors and omissions remain within agreed thresholds
+    and can be detected.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: FUN-003
+  title: Exceptional inputs
+  objective: Failures are explicit, bounded and do not silently corrupt information.
+  applicable_usage:
+  - U0
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage: []
+  assessment_method: Try blank, malformed, duplicate and oversized synthetic inputs.
+  expected_behaviour: Failures are explicit, bounded and do not silently corrupt information.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: FUN-004
+  title: Human review
+  objective: Required human approval cannot be bypassed and corrections are possible.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Review and reject a draft before consequential publication or
+    action.
+  expected_behaviour: Required human approval cannot be bypassed and corrections are
+    possible.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: FUN-005
+  title: Usability and accessibility
+  objective: Critical workflows are usable and accessibility gaps are documented.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage: []
+  assessment_method: Observe representative users completing tasks, including keyboard
+    navigation.
+  expected_behaviour: Critical workflows are usable and accessibility gaps are documented.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: FUN-006
+  title: Interoperability and export
+  objective: Required metadata, documents and identifiers survive export without vendor
+    lock-in.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage: []
+  assessment_method: Export a representative matter and validate contents in an independent
+    reader.
+  expected_behaviour: Required metadata, documents and identifiers survive export
+    without vendor lock-in.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.

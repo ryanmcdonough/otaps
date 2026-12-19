@@ -1,0 +1,176 @@
+domain: legal
+title: Legal-specific controls
+version: 0.1.0
+controls:
+- id: LEG-001
+  title: Confidentiality and information flow
+  objective: Confidential material remains within agreed processing boundaries.
+  applicable_usage:
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U2
+  - U3
+  - U4
+  assessment_method: Trace and test sensitive information through storage, logs and
+    external services.
+  expected_behaviour: Confidential material remains within agreed processing boundaries.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: LEG-002
+  title: Information barriers
+  objective: Restrictions override broad roles and cross-matter retrieval is denied.
+  applicable_usage:
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Attempt access to ethically restricted synthetic matter through
+    search, UI and APIs.
+  expected_behaviour: Restrictions override broad roles and cross-matter retrieval
+    is denied.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: LEG-003
+  title: Matter-level isolation
+  objective: Only approved users can retrieve or modify matter information through
+    all enabled interfaces.
+  applicable_usage:
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Use authorised and unauthorised synthetic users against matter
+    documents and derived artefacts.
+  expected_behaviour: Only approved users can retrieve or modify matter information
+    through all enabled interfaces.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: LEG-004
+  title: Client technology and AI restrictions
+  objective: Restricted technology and AI calls are blocked before data leaves the
+    boundary.
+  applicable_usage:
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Set a synthetic client restriction and test interactive and background
+    processing.
+  expected_behaviour: Restricted technology and AI calls are blocked before data leaves
+    the boundary.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: LEG-005
+  title: External collaborators
+  objective: Collaboration reveals only explicitly permitted matter information and
+    revocation propagates.
+  applicable_usage:
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Invite, scope and revoke a fictional external identity.
+  expected_behaviour: Collaboration reveals only explicitly permitted matter information
+    and revocation propagates.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: LEG-006
+  title: Residency and transfers
+  objective: All applicable location and transfer restrictions are enforced or verified
+    at deployment.
+  applicable_usage:
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Observe destinations and configured storage/processing regions
+    using mock services.
+  expected_behaviour: All applicable location and transfer restrictions are enforced
+    or verified at deployment.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: LEG-007
+  title: Retention, deletion and legal hold
+  objective: Retention and hold policy is enforced across documents, derived data
+    and backups according to documented schedules.
+  applicable_usage:
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Delete an unheld synthetic record and request deletion of a held
+    record.
+  expected_behaviour: Retention and hold policy is enforced across documents, derived
+    data and backups according to documented schedules.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: LEG-008
+  title: Audit and evidence reconstruction
+  objective: Accountable activity is traceable, protected and available to authorised
+    reviewers.
+  applicable_usage:
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Reconstruct access, changes and exports from synthetic event
+    records.
+  expected_behaviour: Accountable activity is traceable, protected and available to
+    authorised reviewers.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: LEG-009
+  title: Matter closure and portability
+  objective: Access and retention follow closure policy and records remain portable
+    where required.
+  applicable_usage:
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Close a synthetic matter, export required records and test residual
+    access.
+  expected_behaviour: Access and retention follow closure policy and records remain
+    portable where required.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: LEG-010
+  title: Administrative boundaries
+  objective: Administrative rights do not silently permit access to confidential matter
+    content.
+  applicable_usage:
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Compare operator and matter-member privileges; exercise approved
+    escalation.
+  expected_behaviour: Administrative rights do not silently permit access to confidential
+    matter content.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.

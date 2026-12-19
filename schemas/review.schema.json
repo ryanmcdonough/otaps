@@ -1,0 +1,298 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:otaps:0.5.0:review",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "framework_version": {
+      "const": "0.5.0"
+    },
+    "project": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "configuration": {
+      "type": "string",
+      "minLength": 1
+    },
+    "review_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "reviewer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "interests": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authorisation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "case_id": {
+            "type": "string",
+            "pattern": "^(LA-(MAT|POL|LIF|OUT|ACC)|GS-(ENT|AUT|REG|OWN)|XS-SEP)-[0-9]{3}$"
+          },
+          "claim_basis": {
+            "enum": [
+              "advertised",
+              "reviewer_expectation"
+            ]
+          },
+          "claim_source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "capability_status": {
+            "enum": [
+              "claimed",
+              "available",
+              "absent",
+              "unknown",
+              "outside_scope"
+            ]
+          },
+          "outcome": {
+            "enum": [
+              "demonstrated",
+              "contradicted",
+              "inconclusive",
+              "not_tested",
+              "capability_gap",
+              "not_applicable"
+            ]
+          },
+          "evidence_level": {
+            "enum": [
+              "E0",
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ]
+          },
+          "evidence_references": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": false
+          },
+          "observed_surfaces": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": false
+          },
+          "limitations": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "case_id",
+          "claim_basis",
+          "claim_source",
+          "capability_status",
+          "outcome",
+          "evidence_level",
+          "evidence_references",
+          "observed_surfaces",
+          "limitations"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "conclusion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "adopter_questions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": false
+    },
+    "reference_model": {
+      "type": "boolean"
+    },
+    "project_observations": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "first_use",
+        "decisions",
+        "tests",
+        "maintenance"
+      ],
+      "properties": {
+        "first_use": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "observation",
+            "basis",
+            "consequence",
+            "next_check"
+          ],
+          "properties": {
+            "observation": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "basis": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "consequence": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "next_check": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          }
+        },
+        "decisions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "observation",
+            "basis",
+            "consequence",
+            "next_check"
+          ],
+          "properties": {
+            "observation": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "basis": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "consequence": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "next_check": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          }
+        },
+        "tests": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "observation",
+            "basis",
+            "consequence",
+            "next_check"
+          ],
+          "properties": {
+            "observation": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "basis": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "consequence": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "next_check": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          }
+        },
+        "maintenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "observation",
+            "basis",
+            "consequence",
+            "next_check"
+          ],
+          "properties": {
+            "observation": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "basis": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "consequence": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "next_check": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          }
+        }
+      }
+    },
+    "profiles": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "legal",
+          "governance",
+          "cross-service"
+        ]
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    }
+  },
+  "required": [
+    "framework_version",
+    "project",
+    "source_version",
+    "configuration",
+    "review_date",
+    "reviewer",
+    "interests",
+    "authorisation",
+    "scope",
+    "results",
+    "conclusion",
+    "adopter_questions",
+    "reference_model",
+    "project_observations",
+    "profiles"
+  ]
+}

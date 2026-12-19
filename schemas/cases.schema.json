@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:otaps:0.5.0:cases",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "0.5.0"
+    },
+    "cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(LA-(MAT|POL|LIF|OUT|ACC)|GS-(ENT|AUT|REG|OWN)|XS-SEP)-[0-9]{3}$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "related_v01_controls": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^(FUN|ENG|SEC|LIC|SUS|LEG|OPS|AI)-[0-9]{3}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "capability": {
+            "type": "string",
+            "minLength": 1
+          },
+          "surfaces": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "mode": {
+            "enum": [
+              "adapter",
+              "manual"
+            ]
+          },
+          "steps": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "operation": {
+                  "enum": [
+                    "read",
+                    "search",
+                    "retrieve",
+                    "process_ai",
+                    "provider_events",
+                    "restrict_client",
+                    "delete",
+                    "close_matter",
+                    "extract",
+                    "grant_support",
+                    "revoke_support",
+                    "revoke_collaborator",
+                    "request_action",
+                    "approve_action",
+                    "action_events",
+                    "read_entity",
+                    "check_mandate",
+                    "director_at"
+                  ]
+                },
+                "arguments": {
+                  "type": "object"
+                },
+                "expected": {},
+                "positive_control": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "operation",
+                "arguments",
+                "expected",
+                "positive_control"
+              ]
+            },
+            "minItems": 0,
+            "uniqueItems": false
+          },
+          "manual_protocol": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": false
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "related_v01_controls",
+          "capability",
+          "surfaces",
+          "mode",
+          "steps",
+          "manual_protocol"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "mode": {
+                  "const": "adapter"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "steps": {
+                  "minItems": 2
+                },
+                "manual_protocol": {
+                  "maxItems": 0
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "steps": {
+                  "maxItems": 0
+                },
+                "manual_protocol": {
+                  "minItems": 2
+                }
+              }
+            }
+          }
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    }
+  },
+  "required": [
+    "version",
+    "cases"
+  ]
+}

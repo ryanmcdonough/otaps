@@ -1,0 +1,162 @@
+{
+  "source": "synthetic",
+  "repository": "fictional/board-papers",
+  "selected_prs": [
+    42
+  ],
+  "selected_issues": [
+    17
+  ],
+  "coverage": {
+    "repository": "returned",
+    "rules/branches/main": "returned",
+    "branches/main/protection": "unavailable",
+    "releases": "returned",
+    "security-advisories": "returned",
+    "pulls/42": "returned",
+    "pulls/42/commits": "returned",
+    "pulls/42/files": "returned",
+    "pulls/42/reviews": "returned",
+    "commits/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/check-runs": "returned",
+    "issues/17": "returned",
+    "issues/17/timeline": "returned"
+  },
+  "pulls": [
+    {
+      "number": 42,
+      "state": "closed",
+      "draft": false,
+      "created_at": "2026-11-02T09:12:00Z",
+      "merged_at": "2026-11-02T09:49:00Z",
+      "closed_at": "2026-11-02T09:49:00Z",
+      "changed_files": 14,
+      "additions": 774,
+      "deletions": 28,
+      "commits": 10,
+      "merge_commit_sha": "cccccccccccccccccccccccccccccccccccccccc",
+      "head": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "base": "main",
+      "has_description": true,
+      "commit_sample": {
+        "count": 10,
+        "matches_total": true,
+        "author_times": {
+          "dated": 10,
+          "missing": 0,
+          "first_utc": "2026-11-02T09:00:00+00:00",
+          "last_utc": "2026-11-02T09:45:00+00:00",
+          "span_seconds": 2700.0,
+          "gaps_seconds": [
+            300.0,
+            300.0,
+            300.0,
+            300.0,
+            300.0,
+            300.0,
+            300.0,
+            300.0,
+            300.0
+          ]
+        },
+        "committer_times": {
+          "dated": 10,
+          "missing": 0,
+          "first_utc": "2026-11-02T09:00:00+00:00",
+          "last_utc": "2026-11-02T09:45:00+00:00",
+          "span_seconds": 2700.0,
+          "gaps_seconds": [
+            300.0,
+            300.0,
+            300.0,
+            300.0,
+            300.0,
+            300.0,
+            300.0,
+            300.0,
+            300.0
+          ]
+        }
+      },
+      "file_sample": {
+        "count": 14,
+        "matches_total": true,
+        "test_like_names": 1
+      },
+      "review_events": [
+        {
+          "id": 71,
+          "account": 1,
+          "account_type": "User",
+          "same_as_author": false,
+          "state": "APPROVED",
+          "submitted_at": "2026-11-02T09:40:00Z",
+          "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "on_observed_head": false,
+          "before_merge": true
+        }
+      ],
+      "check_total": 1,
+      "checks": [
+        {
+          "id": 93,
+          "head": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-11-02T09:48:00Z",
+          "before_merge": true
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "number": 17,
+      "state": "closed",
+      "state_reason": "completed",
+      "created_at": "2026-10-31T17:00:00Z",
+      "closed_at": "2026-11-02T09:49:00Z",
+      "events": [
+        {
+          "event": "cross-referenced",
+          "at": "2026-11-02T09:13:00Z",
+          "commit": null,
+          "mentioned_pr": 42
+        },
+        {
+          "event": "closed",
+          "at": "2026-11-02T09:49:00Z",
+          "commit": "cccccccccccccccccccccccccccccccccccccccc",
+          "mentioned_pr": null
+        }
+      ]
+    }
+  ],
+  "limits": "Selected sample, first page only. Current settings and returned events. No historical enforcement or deployment inference.",
+  "default_branch": "main",
+  "active_rule_types": [
+    "pull_request"
+  ],
+  "releases": [
+    {
+      "tag_name": "1.2.1",
+      "published_at": "2026-11-03T10:00:00Z",
+      "prerelease": false
+    }
+  ],
+  "published_advisories": [
+    {
+      "id": "FICTIONAL-01",
+      "published_at": "2026-11-04T10:00:00Z",
+      "withdrawn_at": null,
+      "patches": [
+        {
+          "package": "board-papers",
+          "affected": "<1.2.1",
+          "fixed": "1.2.1"
+        }
+      ]
+    }
+  ],
+  "format": "otaps-history-0.5",
+  "collected_at": "2026-11-05T10:00:00Z"
+}

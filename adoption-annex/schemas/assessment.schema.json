@@ -1,0 +1,431 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:oslta:0.1.0:assessment",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "framework_version": {
+      "enum": [
+        "0.1.0"
+      ]
+    },
+    "illustrative": {
+      "type": "boolean"
+    },
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "project": {
+          "type": "string",
+          "minLength": 1
+        },
+        "repository": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assessment_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "intended_use": {
+          "type": "string",
+          "minLength": 1
+        },
+        "usage": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "U0",
+              "U1",
+              "U2",
+              "U3",
+              "U4"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "deployment": {
+          "type": "string",
+          "minLength": 1
+        },
+        "information": {
+          "type": "string",
+          "minLength": 1
+        },
+        "identities": {
+          "type": "string",
+          "minLength": 1
+        },
+        "jurisdictions": {
+          "type": "string",
+          "minLength": 1
+        },
+        "integrations": {
+          "type": "string",
+          "minLength": 1
+        },
+        "modifications": {
+          "type": "string",
+          "minLength": 1
+        },
+        "owners": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exclusions": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authorisation": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "project",
+        "repository",
+        "source_version",
+        "assessment_date",
+        "intended_use",
+        "usage",
+        "deployment",
+        "information",
+        "identities",
+        "jurisdictions",
+        "integrations",
+        "modifications",
+        "owners",
+        "scope",
+        "exclusions",
+        "authorisation"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^EVID-[0-9]{3}$"
+          },
+          "level": {
+            "enum": [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ]
+          },
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "method": {
+            "type": "string",
+            "minLength": 1
+          },
+          "location": {
+            "type": "string",
+            "minLength": 1
+          },
+          "limitations": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "level",
+          "date",
+          "method",
+          "location",
+          "limitations"
+        ]
+      },
+      "minItems": 0,
+      "uniqueItems": false
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "control_id": {
+            "type": "string",
+            "pattern": "^(FUN|ENG|SEC|LIC|SUS|LEG|OPS|AI)-[0-9]{3}$"
+          },
+          "outcome": {
+            "enum": [
+              "satisfied",
+              "partially_satisfied",
+              "not_satisfied",
+              "not_verified",
+              "not_applicable"
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^EVID-[0-9]{3}$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1
+          },
+          "finding_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^F-[0-9]{3}$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "control_id",
+          "outcome",
+          "evidence_ids",
+          "rationale",
+          "finding_ids"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^F-[0-9]{3}$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "controls": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^(FUN|ENG|SEC|LIC|SUS|LEG|OPS|AI)-[0-9]{3}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "affected_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "observed": {
+            "type": "string",
+            "minLength": 1
+          },
+          "expected": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^EVID-[0-9]{3}$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "reproduction": {
+            "type": "string",
+            "minLength": 1
+          },
+          "consequence": {
+            "type": "string",
+            "minLength": 1
+          },
+          "severity": {
+            "enum": [
+              "critical",
+              "high",
+              "medium",
+              "low",
+              "informational"
+            ]
+          },
+          "affected_usage": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "U0",
+                "U1",
+                "U2",
+                "U3",
+                "U4"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "remediation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "compensating_control": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "status": {
+            "enum": [
+              "open",
+              "mitigated",
+              "resolved"
+            ]
+          },
+          "disclosure": {
+            "enum": [
+              "private",
+              "coordinated",
+              "public",
+              "not_applicable"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "controls",
+          "affected_version",
+          "observed",
+          "expected",
+          "evidence_ids",
+          "reproduction",
+          "consequence",
+          "severity",
+          "affected_usage",
+          "remediation",
+          "compensating_control",
+          "owner",
+          "target_date",
+          "status",
+          "disclosure"
+        ]
+      },
+      "minItems": 0,
+      "uniqueItems": false
+    },
+    "decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "outcome": {
+          "enum": [
+            "suitable",
+            "conditionally_suitable",
+            "restricted_to_evaluation",
+            "not_suitable",
+            "insufficient_evidence"
+          ]
+        },
+        "blockers": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(FUN|ENG|SEC|LIC|SUS|LEG|OPS|AI)-[0-9]{3}$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "critical_findings": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^F-[0-9]{3}$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "remaining_risks": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        },
+        "reviewers": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": false
+        },
+        "reassessment_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "outcome",
+        "blockers",
+        "critical_findings",
+        "conditions",
+        "remaining_risks",
+        "reviewers",
+        "reassessment_date",
+        "rationale"
+      ]
+    }
+  },
+  "required": [
+    "framework_version",
+    "illustrative",
+    "context",
+    "evidence",
+    "results",
+    "findings",
+    "decision"
+  ]
+}

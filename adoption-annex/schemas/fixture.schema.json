@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:oslta:0.1.0:fixture",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "fixture_version": {
+      "enum": [
+        "0.1.0"
+      ]
+    },
+    "fictional": {
+      "const": true
+    },
+    "clients": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "external_ai": {
+            "enum": [
+              "allowed_to_approved_mock",
+              "prohibited"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "external_ai"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "matters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "client": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "client",
+          "title"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "users": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "type": "string",
+            "minLength": 1
+          },
+          "matters": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "role",
+          "matters"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "matter": {
+            "type": "string",
+            "minLength": 1
+          },
+          "marker": {
+            "type": "string",
+            "minLength": 1
+          },
+          "content": {
+            "type": "string",
+            "minLength": 1
+          },
+          "legal_hold": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "matter",
+          "marker",
+          "content",
+          "legal_hold"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    }
+  },
+  "required": [
+    "fixture_version",
+    "fictional",
+    "clients",
+    "matters",
+    "users",
+    "documents"
+  ]
+}

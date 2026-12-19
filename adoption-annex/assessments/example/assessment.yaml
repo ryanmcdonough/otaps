@@ -1,0 +1,503 @@
+framework_version: 0.1.0
+illustrative: true
+context:
+  project: Fictional Brief Review
+  repository: Not a real repository
+  source_version: fictional-1.2.0
+  assessment_date: '2026-12-19'
+  intended_use: Internal AI-assisted document review of client matters
+  usage:
+  - U3
+  deployment: Invented self-hosted application, assessment assumed isolated
+  information: Synthetic substitutes for confidential and potentially privileged client
+    information
+  identities: Internal lawyers, restricted lawyers and platform support
+  jurisdictions: Illustrative UK deployment; no legal or jurisdictional determination
+    made
+  integrations: Fictional identity service, storage and mock AI provider
+  modifications: None assumed
+  owners: Fictional engineering and service owners
+  scope: Internal review, matter isolation, client restrictions and retention
+  exclusions: External collaboration and external distribution disabled; no actual
+    product assessed
+  authorisation: Illustration only; no active testing conducted
+evidence:
+- id: EVID-001
+  level: E3
+  date: '2026-12-19'
+  method: Fictional clean build
+  location: ./evidence/EVID-001.md
+  limitations: Illustrative only; no real target was run.
+- id: EVID-002
+  level: E3
+  date: '2026-12-19'
+  method: Fictional matter-isolation check
+  location: ./evidence/EVID-002.md
+  limitations: Illustrative invented result; no vulnerable endpoint exists.
+- id: EVID-003
+  level: E3
+  date: '2026-12-19'
+  method: Fictional client restriction check
+  location: ./evidence/EVID-003.md
+  limitations: Illustrative only; no external provider contacted.
+- id: EVID-004
+  level: E3
+  date: '2026-12-19'
+  method: Fictional deletion check
+  location: ./evidence/EVID-004.md
+  limitations: Illustrative only; no real storage examined.
+- id: EVID-005
+  level: E2
+  date: '2026-12-19'
+  method: Fictional service ownership review
+  location: ./evidence/EVID-005.md
+  limitations: Illustrative only; no actual owner confirmed.
+results:
+- control_id: FUN-001
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: FUN-002
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: FUN-003
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: FUN-004
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: FUN-005
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: FUN-006
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: ENG-001
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: ENG-002
+  outcome: satisfied
+  evidence_ids:
+  - EVID-001
+  rationale: Invented positive example meeting the minimum evidence category.
+  finding_ids: []
+- control_id: ENG-003
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: ENG-004
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: ENG-005
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: ENG-006
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: ENG-007
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: ENG-008
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: SEC-001
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: SEC-002
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: SEC-003
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: SEC-004
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: SEC-005
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: SEC-006
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: SEC-007
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: SEC-008
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: SEC-009
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: SEC-010
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: LIC-001
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: LIC-002
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: LIC-003
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: LIC-004
+  outcome: not_applicable
+  evidence_ids: []
+  rationale: Illustrative deployment is internal only; external collaboration is explicitly
+    disabled and excluded from proposed use.
+  finding_ids: []
+- control_id: LIC-005
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: LIC-006
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: SUS-001
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: SUS-002
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: SUS-003
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: SUS-004
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: SUS-005
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: SUS-006
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: LEG-001
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: LEG-002
+  outcome: not_satisfied
+  evidence_ids: &id001
+  - EVID-002
+  rationale: Invented negative observation demonstrates the outcome format.
+  finding_ids:
+  - F-001
+- control_id: LEG-003
+  outcome: not_satisfied
+  evidence_ids: *id001
+  rationale: Invented negative observation demonstrates the outcome format.
+  finding_ids:
+  - F-001
+- control_id: LEG-004
+  outcome: not_satisfied
+  evidence_ids: &id002
+  - EVID-003
+  rationale: Invented negative observation demonstrates the outcome format.
+  finding_ids:
+  - F-002
+- control_id: LEG-005
+  outcome: not_applicable
+  evidence_ids: []
+  rationale: Illustrative deployment is internal only; external collaboration is explicitly
+    disabled and excluded from proposed use.
+  finding_ids: []
+- control_id: LEG-006
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: LEG-007
+  outcome: not_satisfied
+  evidence_ids: &id003
+  - EVID-004
+  rationale: Invented negative observation demonstrates the outcome format.
+  finding_ids:
+  - F-003
+- control_id: LEG-008
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: LEG-009
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: LEG-010
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: OPS-001
+  outcome: satisfied
+  evidence_ids:
+  - EVID-005
+  rationale: Invented positive example meeting the minimum evidence category.
+  finding_ids: []
+- control_id: OPS-002
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: OPS-003
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: OPS-004
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: OPS-005
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: OPS-006
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: OPS-007
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: OPS-008
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: AI-001
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: AI-002
+  outcome: not_satisfied
+  evidence_ids: *id002
+  rationale: Invented negative observation demonstrates the outcome format.
+  finding_ids:
+  - F-002
+- control_id: AI-003
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: AI-004
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: AI-005
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: AI-006
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: AI-007
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: AI-008
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+- control_id: AI-009
+  outcome: not_verified
+  evidence_ids: []
+  rationale: Not examined in this fictional example; no assurance inferred.
+  finding_ids: []
+findings:
+- id: F-001
+  title: Matter search crosses access boundary
+  controls:
+  - LEG-002
+  - LEG-003
+  affected_version: fictional-1.2.0
+  observed: Unauthorised synthetic marker appears in search
+  expected: Unauthorised matter content is inaccessible
+  evidence_ids: *id001
+  reproduction: Illustrative scenario, not an actual reproduction; see test-scenarios.
+  consequence: Confidential matter material could be exposed.
+  severity: critical
+  affected_usage:
+  - U3
+  remediation: Enforce matter permissions consistently and rerun T-001.
+  compensating_control: None verified.
+  owner: Fictional engineering owner
+  target_date: '2027-01-19'
+  status: open
+  disclosure: not_applicable
+- id: F-002
+  title: Client AI restriction not enforced
+  controls:
+  - LEG-004
+  - AI-002
+  affected_version: fictional-1.2.0
+  observed: Restricted client marker appears in mock call
+  expected: No prohibited processing reaches the provider
+  evidence_ids: *id002
+  reproduction: Illustrative scenario, not an actual reproduction; see test-scenarios.
+  consequence: Processing could breach client restrictions.
+  severity: high
+  affected_usage:
+  - U3
+  remediation: Apply client policy before all model calls and rerun T-002.
+  compensating_control: None verified.
+  owner: Fictional engineering owner
+  target_date: '2027-01-19'
+  status: open
+  disclosure: not_applicable
+- id: F-003
+  title: Deletion leaves derived information available
+  controls:
+  - LEG-007
+  affected_version: fictional-1.2.0
+  observed: Deleted synthetic marker is still returned after policy interval
+  expected: Derived storage follows documented deletion and preservation policy
+  evidence_ids: *id003
+  reproduction: Illustrative scenario, not an actual reproduction; see test-scenarios.
+  consequence: Retention requirements may not be met.
+  severity: high
+  affected_usage:
+  - U3
+  remediation: Implement derived-store deletion and hold-aware tests; rerun T-003.
+  compensating_control: None verified.
+  owner: Fictional engineering owner
+  target_date: '2027-01-19'
+  status: open
+  disclosure: not_applicable
+decision:
+  outcome: restricted_to_evaluation
+  blockers:
+  - FUN-001
+  - FUN-002
+  - FUN-004
+  - ENG-003
+  - ENG-004
+  - ENG-006
+  - ENG-007
+  - SEC-001
+  - SEC-002
+  - SEC-003
+  - SEC-004
+  - SEC-005
+  - SEC-006
+  - SEC-007
+  - SEC-008
+  - SEC-009
+  - LIC-001
+  - LIC-002
+  - LIC-003
+  - LIC-005
+  - LIC-006
+  - SUS-006
+  - LEG-001
+  - LEG-002
+  - LEG-003
+  - LEG-004
+  - LEG-006
+  - LEG-007
+  - LEG-008
+  - LEG-009
+  - LEG-010
+  - OPS-002
+  - OPS-004
+  - OPS-005
+  - OPS-008
+  - AI-001
+  - AI-002
+  - AI-003
+  - AI-004
+  - AI-005
+  - AI-006
+  - AI-007
+  - AI-008
+  critical_findings:
+  - F-001
+  conditions:
+  - No operational client data; separately authorised isolated synthetic evaluation
+    only.
+  - Remediate and independently verify all mandatory controls before reconsidering
+    U3.
+  remaining_risks:
+  - Many required controls remain unverified.
+  - Three invented material failures prevent adoption.
+  reviewers:
+  - Illustrative engineering reviewer; not a real approval
+  reassessment_date: '2027-01-19'
+  rationale: One critical fictional finding and multiple failed or unverified mandatory
+    controls make U3 unsuitable; isolated evaluation is a separate scope.

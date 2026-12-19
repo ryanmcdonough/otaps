@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:oslta:0.1.0:finding",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^F-[0-9]{3}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "controls": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(FUN|ENG|SEC|LIC|SUS|LEG|OPS|AI)-[0-9]{3}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "affected_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "observed": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expected": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^EVID-[0-9]{3}$"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "reproduction": {
+      "type": "string",
+      "minLength": 1
+    },
+    "consequence": {
+      "type": "string",
+      "minLength": 1
+    },
+    "severity": {
+      "enum": [
+        "critical",
+        "high",
+        "medium",
+        "low",
+        "informational"
+      ]
+    },
+    "affected_usage": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "U0",
+          "U1",
+          "U2",
+          "U3",
+          "U4"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "remediation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "compensating_control": {
+      "type": "string",
+      "minLength": 1
+    },
+    "owner": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "enum": [
+        "open",
+        "mitigated",
+        "resolved"
+      ]
+    },
+    "disclosure": {
+      "enum": [
+        "private",
+        "coordinated",
+        "public",
+        "not_applicable"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "controls",
+    "affected_version",
+    "observed",
+    "expected",
+    "evidence_ids",
+    "reproduction",
+    "consequence",
+    "severity",
+    "affected_usage",
+    "remediation",
+    "compensating_control",
+    "owner",
+    "target_date",
+    "status",
+    "disclosure"
+  ]
+}

@@ -1,0 +1,144 @@
+domain: engineering
+title: Engineering maturity
+version: 0.1.0
+controls:
+- id: ENG-001
+  title: Architecture and data flows
+  objective: Architecture and real data paths are documented with boundaries and trust
+    assumptions.
+  applicable_usage:
+  - U0
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage: []
+  assessment_method: Trace entry points, storage, background jobs and external dependencies.
+  expected_behaviour: Architecture and real data paths are documented with boundaries
+    and trust assumptions.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: ENG-002
+  title: Independent build
+  objective: Build succeeds with locked dependencies and documented prerequisites.
+  applicable_usage:
+  - U0
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  assessment_method: Build pinned source using documented commands in a clean environment.
+  expected_behaviour: Build succeeds with locked dependencies and documented prerequisites.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: ENG-003
+  title: Dependency inventory
+  objective: Versions, sources and ownership of material dependencies are identifiable.
+  applicable_usage:
+  - U0
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage:
+  - U2
+  - U3
+  - U4
+  assessment_method: Generate or review an inventory including transitive and runtime
+    dependencies.
+  expected_behaviour: Versions, sources and ownership of material dependencies are
+    identifiable.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: ENG-004
+  title: Regression tests
+  objective: Tests exercise critical behaviour and fail when expected.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Run tests and introduce a benign local broken behaviour to check
+    detection.
+  expected_behaviour: Tests exercise critical behaviour and fail when expected.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: ENG-005
+  title: CI and review
+  objective: Meaningful gates exist or adopting team provides equivalent controls.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage: []
+  assessment_method: Inspect workflow configuration, branch review and release checks.
+  expected_behaviour: Meaningful gates exist or adopting team provides equivalent
+    controls.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: ENG-006
+  title: Migration and rollback
+  objective: Data and access rules remain intact or recovery procedure is verified.
+  applicable_usage:
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E3
+  blocking_usage:
+  - U3
+  - U4
+  assessment_method: Upgrade and roll back a synthetic database using supported procedure.
+  expected_behaviour: Data and access rules remain intact or recovery procedure is
+    verified.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: ENG-007
+  title: Configuration separation
+  objective: Secrets and unsafe development defaults are excluded from production
+    configuration.
+  applicable_usage:
+  - U0
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage:
+  - U2
+  - U3
+  - U4
+  assessment_method: Compare development, test and deployment settings.
+  expected_behaviour: Secrets and unsafe development defaults are excluded from production
+    configuration.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.
+- id: ENG-008
+  title: Maintainability and knowledge
+  objective: An independent engineer can explain relevant behaviour and safely change
+    it.
+  applicable_usage:
+  - U1
+  - U2
+  - U3
+  - U4
+  minimum_evidence: E2
+  blocking_usage: []
+  assessment_method: Walk through a small change and identify owners of key modules.
+  expected_behaviour: An independent engineer can explain relevant behaviour and safely
+    change it.
+  applicability_note: Apply where the assessed capability or obligation is relevant;
+    justify exclusions.

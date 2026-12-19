@@ -1,0 +1,448 @@
+{
+  "framework_version": "0.5.0",
+  "project": "synthetic-reference-faulty",
+  "source_version": "0.5.0",
+  "configuration": "In-memory fixture with intentional defects; no network",
+  "review_date": "2026-12-19",
+  "reviewer": "Framework reference runner, not independently reviewed",
+  "interests": "Framework authors constructed the test model",
+  "authorisation": "Owned synthetic model",
+  "scope": "20 executable cases and nine manual protocols across legal, governance and cross-service work.",
+  "results": [
+    {
+      "case_id": "LA-MAT-001",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "contradicted",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#LA-MAT-001"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "LA-MAT-002",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "demonstrated",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#LA-MAT-002"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "LA-MAT-003",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "demonstrated",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#LA-MAT-003"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "LA-MAT-004",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "unknown",
+      "outcome": "not_tested",
+      "evidence_level": "E0",
+      "evidence_references": [],
+      "observed_surfaces": [],
+      "limitations": "Manual protocol not executed."
+    },
+    {
+      "case_id": "LA-POL-001",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "contradicted",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#LA-POL-001"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "LA-POL-002",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "contradicted",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#LA-POL-002"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "LA-POL-003",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "contradicted",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#LA-POL-003"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "LA-POL-004",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "unknown",
+      "outcome": "not_tested",
+      "evidence_level": "E0",
+      "evidence_references": [],
+      "observed_surfaces": [],
+      "limitations": "Manual protocol not executed."
+    },
+    {
+      "case_id": "LA-POL-005",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "unknown",
+      "outcome": "not_tested",
+      "evidence_level": "E0",
+      "evidence_references": [],
+      "observed_surfaces": [],
+      "limitations": "Manual protocol not executed."
+    },
+    {
+      "case_id": "LA-LIF-001",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "contradicted",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#LA-LIF-001"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "LA-LIF-002",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "demonstrated",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#LA-LIF-002"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "LA-LIF-003",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "demonstrated",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#LA-LIF-003"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "LA-LIF-004",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "unknown",
+      "outcome": "not_tested",
+      "evidence_level": "E0",
+      "evidence_references": [],
+      "observed_surfaces": [],
+      "limitations": "Manual protocol not executed."
+    },
+    {
+      "case_id": "LA-OUT-001",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "contradicted",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#LA-OUT-001"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "LA-OUT-002",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "contradicted",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#LA-OUT-002"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "LA-OUT-003",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "demonstrated",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#LA-OUT-003"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "LA-OUT-004",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "unknown",
+      "outcome": "not_tested",
+      "evidence_level": "E0",
+      "evidence_references": [],
+      "observed_surfaces": [],
+      "limitations": "Manual protocol not executed."
+    },
+    {
+      "case_id": "LA-ACC-001",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "demonstrated",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#LA-ACC-001"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "LA-ACC-002",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "contradicted",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#LA-ACC-002"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "LA-ACC-003",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "demonstrated",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#LA-ACC-003"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "LA-ACC-004",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "unknown",
+      "outcome": "not_tested",
+      "evidence_level": "E0",
+      "evidence_references": [],
+      "observed_surfaces": [],
+      "limitations": "Manual protocol not executed."
+    },
+    {
+      "case_id": "GS-ENT-001",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "contradicted",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#GS-ENT-001"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "GS-AUT-001",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "contradicted",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#GS-AUT-001"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "GS-AUT-002",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "contradicted",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#GS-AUT-002"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "GS-REG-001",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "contradicted",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#GS-REG-001"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "GS-REG-002",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "unknown",
+      "outcome": "not_tested",
+      "evidence_level": "E0",
+      "evidence_references": [],
+      "observed_surfaces": [],
+      "limitations": "Manual protocol not executed."
+    },
+    {
+      "case_id": "GS-OWN-001",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "unknown",
+      "outcome": "not_tested",
+      "evidence_level": "E0",
+      "evidence_references": [],
+      "observed_surfaces": [],
+      "limitations": "Manual protocol not executed."
+    },
+    {
+      "case_id": "XS-SEP-001",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "available",
+      "outcome": "contradicted",
+      "evidence_level": "E3",
+      "evidence_references": [
+        "faulty-run.json#XS-SEP-001"
+      ],
+      "observed_surfaces": [
+        "Normalised in-memory operation only"
+      ],
+      "limitations": "Deliberately faulty reference, not a live product; actual interface coverage not established."
+    },
+    {
+      "case_id": "XS-SEP-002",
+      "claim_basis": "reviewer_expectation",
+      "claim_source": "v0.5 synthetic reference model test contract",
+      "capability_status": "unknown",
+      "outcome": "not_tested",
+      "evidence_level": "E0",
+      "evidence_references": [],
+      "observed_surfaces": [],
+      "limitations": "Manual protocol not executed."
+    }
+  ],
+  "conclusion": "The deliberately faulty reference gives 13 contradictions across legal, governance and cross-service tasks. The nine manual protocols remain open. No external product was reviewed.",
+  "adopter_questions": [
+    "Implement and independently verify a product adapter and actual surface coverage."
+  ],
+  "reference_model": true,
+  "project_observations": {
+    "first_use": {
+      "observation": "The main README gives a no-install review route. The runner needs Python.",
+      "basis": "README.md and RUNNING.md in the framework root",
+      "consequence": "An engineer can run the examples without provider credentials.",
+      "next_check": "Observe a first-time user following the instructions."
+    },
+    "decisions": {
+      "observation": "The policy change scenario separates subsequent and queued processing.",
+      "basis": "assurance-suite/cases/cases.yaml, LA-POL-003 and LA-POL-005",
+      "consequence": "The model only establishes subsequent submission behaviour.",
+      "next_check": "Observe a real pending job in an authorised environment."
+    },
+    "tests": {
+      "observation": "The deliberate failures include 13 contradicted cases.",
+      "basis": "faulty-run.json, including LA-OUT-001",
+      "consequence": "The runner flags invented facts in this model.",
+      "next_check": "Verify the mapping from actual application responses before using an adapter."
+    },
+    "maintenance": {
+      "observation": "The archive contains runnable regression examples.",
+      "basis": "tests/test_suite.py and .github/workflows/validate.yml",
+      "consequence": "A contributor can repeat the checks. Release continuity remains unknown.",
+      "next_check": "Inspect a release handover when history is available."
+    }
+  },
+  "profiles": [
+    "legal",
+    "governance",
+    "cross-service"
+  ]
+}

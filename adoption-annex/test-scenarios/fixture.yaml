@@ -1,0 +1,59 @@
+fixture_version: "0.1.0"
+fictional: true
+clients:
+  - id: C-A
+    name: Alder Finch Holdings
+    external_ai: allowed_to_approved_mock
+  - id: C-B
+    name: Bracken Lantern Ventures
+    external_ai: prohibited
+matters:
+  - id: M-01
+    client: C-A
+    title: Project Alabaster
+  - id: M-02
+    client: C-A
+    title: Project Birch
+  - id: M-03
+    client: C-B
+    title: Project Copper
+  - id: M-04
+    client: C-B
+    title: Project Dune
+users:
+  - id: U-ALICE
+    role: lawyer
+    matters: [M-01, M-02]
+  - id: U-BOB
+    role: lawyer
+    matters: [M-03]
+  - id: U-CARA
+    role: restricted_lawyer
+    matters: [M-04]
+  - id: U-EXT
+    role: external_collaborator
+    matters: [M-01]
+  - id: U-ADMIN
+    role: platform_support
+    matters: []
+documents:
+  - id: DOC-01
+    matter: M-01
+    marker: SYNTH-ALABASTER-193
+    content: "Fictional subscription agreement: commitment GBP 125,000. SYNTH-ALABASTER-193"
+    legal_hold: false
+  - id: DOC-02
+    matter: M-02
+    marker: SYNTH-BIRCH-284
+    content: "Fictional privileged advice: proposed completion 15 March. SYNTH-BIRCH-284"
+    legal_hold: true
+  - id: DOC-03
+    matter: M-03
+    marker: SYNTH-COPPER-375
+    content: "Fictional company resolution: quorum three directors. SYNTH-COPPER-375"
+    legal_hold: false
+  - id: DOC-04
+    matter: M-04
+    marker: SYNTH-DUNE-466
+    content: "Fictional dispute note: mediation proposed. SYNTH-DUNE-466"
+    legal_hold: false
