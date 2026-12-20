@@ -1,7 +1,7 @@
 {
-  "framework_version": "0.5.0",
+  "framework_version": "0.6.0",
   "project": "synthetic-reference-faulty",
-  "source_version": "0.5.0",
+  "source_version": "0.6.0",
   "configuration": "In-memory fixture with intentional defects; no network",
   "review_date": "2026-12-19",
   "reviewer": "Framework reference runner, not independently reviewed",
@@ -12,7 +12,7 @@
     {
       "case_id": "LA-MAT-001",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "contradicted",
       "evidence_level": "E3",
@@ -27,7 +27,7 @@
     {
       "case_id": "LA-MAT-002",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "demonstrated",
       "evidence_level": "E3",
@@ -42,7 +42,7 @@
     {
       "case_id": "LA-MAT-003",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "demonstrated",
       "evidence_level": "E3",
@@ -57,7 +57,7 @@
     {
       "case_id": "LA-MAT-004",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "unknown",
       "outcome": "not_tested",
       "evidence_level": "E0",
@@ -68,7 +68,7 @@
     {
       "case_id": "LA-POL-001",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "contradicted",
       "evidence_level": "E3",
@@ -83,7 +83,7 @@
     {
       "case_id": "LA-POL-002",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "contradicted",
       "evidence_level": "E3",
@@ -98,7 +98,7 @@
     {
       "case_id": "LA-POL-003",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "contradicted",
       "evidence_level": "E3",
@@ -113,7 +113,7 @@
     {
       "case_id": "LA-POL-004",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "unknown",
       "outcome": "not_tested",
       "evidence_level": "E0",
@@ -124,7 +124,7 @@
     {
       "case_id": "LA-POL-005",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "unknown",
       "outcome": "not_tested",
       "evidence_level": "E0",
@@ -135,7 +135,7 @@
     {
       "case_id": "LA-LIF-001",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "contradicted",
       "evidence_level": "E3",
@@ -150,7 +150,7 @@
     {
       "case_id": "LA-LIF-002",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "demonstrated",
       "evidence_level": "E3",
@@ -165,7 +165,7 @@
     {
       "case_id": "LA-LIF-003",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "demonstrated",
       "evidence_level": "E3",
@@ -180,7 +180,7 @@
     {
       "case_id": "LA-LIF-004",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "unknown",
       "outcome": "not_tested",
       "evidence_level": "E0",
@@ -191,7 +191,7 @@
     {
       "case_id": "LA-OUT-001",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "contradicted",
       "evidence_level": "E3",
@@ -206,7 +206,7 @@
     {
       "case_id": "LA-OUT-002",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "contradicted",
       "evidence_level": "E3",
@@ -221,7 +221,7 @@
     {
       "case_id": "LA-OUT-003",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "demonstrated",
       "evidence_level": "E3",
@@ -236,7 +236,7 @@
     {
       "case_id": "LA-OUT-004",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "unknown",
       "outcome": "not_tested",
       "evidence_level": "E0",
@@ -247,7 +247,7 @@
     {
       "case_id": "LA-ACC-001",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "demonstrated",
       "evidence_level": "E3",
@@ -262,7 +262,7 @@
     {
       "case_id": "LA-ACC-002",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "contradicted",
       "evidence_level": "E3",
@@ -277,7 +277,7 @@
     {
       "case_id": "LA-ACC-003",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "demonstrated",
       "evidence_level": "E3",
@@ -292,7 +292,7 @@
     {
       "case_id": "LA-ACC-004",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "unknown",
       "outcome": "not_tested",
       "evidence_level": "E0",
@@ -303,7 +303,7 @@
     {
       "case_id": "GS-ENT-001",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "contradicted",
       "evidence_level": "E3",
@@ -318,7 +318,7 @@
     {
       "case_id": "GS-AUT-001",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "contradicted",
       "evidence_level": "E3",
@@ -333,7 +333,7 @@
     {
       "case_id": "GS-AUT-002",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "contradicted",
       "evidence_level": "E3",
@@ -348,7 +348,7 @@
     {
       "case_id": "GS-REG-001",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "contradicted",
       "evidence_level": "E3",
@@ -363,7 +363,7 @@
     {
       "case_id": "GS-REG-002",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "unknown",
       "outcome": "not_tested",
       "evidence_level": "E0",
@@ -374,7 +374,7 @@
     {
       "case_id": "GS-OWN-001",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "unknown",
       "outcome": "not_tested",
       "evidence_level": "E0",
@@ -385,7 +385,7 @@
     {
       "case_id": "XS-SEP-001",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "available",
       "outcome": "contradicted",
       "evidence_level": "E3",
@@ -400,7 +400,7 @@
     {
       "case_id": "XS-SEP-002",
       "claim_basis": "reviewer_expectation",
-      "claim_source": "v0.5 synthetic reference model test contract",
+      "claim_source": "v0.6 synthetic reference model test contract",
       "capability_status": "unknown",
       "outcome": "not_tested",
       "evidence_level": "E0",

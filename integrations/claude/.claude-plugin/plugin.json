@@ -1,7 +1,7 @@
 {
   "name": "otaps",
   "description": "Open Technology Assurance for Professional Services (OTAPS). Review professional workflows, project decisions and development history using supplied local evidence.",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "author": {
     "name": "Ryan McDonough and contributors"
   },

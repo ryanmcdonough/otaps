@@ -1,6 +1,6 @@
 # Open Technology Assurance for Professional Services
 
-**OTAPS · Practical review guide · v0.5**
+**OTAPS · Practical review guide · v0.6**
 
 You can tell somebody a great deal about how a document review tool’s been built whilst being absolutely no use to the lawyer who wanted to know whether they could put a particular document into it.
 

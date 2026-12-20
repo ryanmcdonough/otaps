@@ -1,4 +1,4 @@
-fixture_version: 0.5.0
+fixture_version: 0.6.0
 fictional: true
 clients:
 - id: C-A

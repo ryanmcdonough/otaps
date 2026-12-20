@@ -128,7 +128,7 @@ class ManualEvidenceTests(unittest.TestCase):
             item=next(r for r in review['results'] if r['case_id']=='LA-POL-005')
             item.update(capability_status='available',outcome='contradicted',evidence_level='E3',
                         evidence_references=['note.json#LA-POL-005'],observed_surfaces=['Mock queue'])
-            note=dict(kind='manual',framework_version='0.5.0',target='synthetic-reference-faulty@0.5.0',
+            note=dict(kind='manual',framework_version='0.6.0',target='synthetic-reference-faulty@0.6.0',
                       reference_model=True,case_id='LA-POL-005',outcome='contradicted',evidence_level='E3',
                       witness='Test fixture',date='2026-12-19',configuration='Unit test',
                       positive_control='Permitted mock request',observations='Simulated disagreement',

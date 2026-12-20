@@ -1,9 +1,9 @@
 {
-  "framework_version": "0.5.0",
-  "fixture_version": "0.5.0",
-  "target": "synthetic-reference-conforming@0.5.0",
+  "framework_version": "0.6.0",
+  "fixture_version": "0.6.0",
+  "target": "synthetic-reference-conforming@0.6.0",
   "reference_model": true,
-  "generated_at": "2026-12-19T09:21:45.683074+00:00",
+  "generated_at": "2026-12-19T09:52:56.178694+00:00",
   "limitations": [
     "Logical adapter observations only; manual surfaces and deployment assurance not established."
   ],

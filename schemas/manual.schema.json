@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:otaps:0.5.0:manual",
+  "$id": "urn:otaps:0.6.0:manual",
   "type": "object",
   "additionalProperties": false,
   "properties": {
@@ -8,7 +8,7 @@
       "const": "manual"
     },
     "framework_version": {
-      "const": "0.5.0"
+      "const": "0.6.0"
     },
     "target": {
       "type": "string",

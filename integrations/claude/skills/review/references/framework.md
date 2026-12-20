@@ -1,6 +1,6 @@
 # Open Technology Assurance for Professional Services
 
-OTAPS · Review method · Version 0.5.0
+OTAPS · Review method · Version 0.6.0
 
 If I’ve asked you to have a look at some software for me, the most useful thing you can do early on is establish how far I’m proposing to go with it. I might be looking for something to demonstrate at a team meeting on Friday, whereas you might be under the impression that I’d like you to take responsibility for running it for the next five years. We’re likely to have quite different views on how long the review ought to take.
 

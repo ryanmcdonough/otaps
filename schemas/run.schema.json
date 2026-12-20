@@ -1,14 +1,14 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:otaps:0.5.0:run",
+  "$id": "urn:otaps:0.6.0:run",
   "type": "object",
   "additionalProperties": false,
   "properties": {
     "framework_version": {
-      "const": "0.5.0"
+      "const": "0.6.0"
     },
     "fixture_version": {
-      "const": "0.5.0"
+      "const": "0.6.0"
     },
     "target": {
       "type": "string",

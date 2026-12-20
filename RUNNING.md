@@ -10,6 +10,7 @@ source .venv/bin/activate
 # .venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 python scripts/validate.py
+python scripts/verify_pack.py
 python -m unittest discover -s tests -v
 python scripts/run_suite.py --reference conforming --output reference-results.json
 python scripts/run_suite.py --reference faulty --output faulty-results.json

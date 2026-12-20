@@ -1,11 +1,11 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:otaps:0.5.0:cases",
+  "$id": "urn:otaps:0.6.0:cases",
   "type": "object",
   "additionalProperties": false,
   "properties": {
     "version": {
-      "const": "0.5.0"
+      "const": "0.6.0"
     },
     "cases": {
       "type": "array",

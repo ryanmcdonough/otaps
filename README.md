@@ -1,10 +1,21 @@
 # Open Technology Assurance for Professional Services
 
-**OTAPS · v0.5.0 · Working draft**
+**OTAPS · v0.6.0 · Working draft**
 
 If you’ve been sent a link to an open-source project and asked whether it’s any good, it’s worth finding out what the person who sent it to you was hoping to do with it. A lawyer and a corporate administrator working for the same client might be equally enthusiastic about how easy it is to find a piece of legal advice, right up until they discover that they can both find it.
 
 OTAPS is a practical guide to reviewing software for legal and governance work. You can make a useful start with a browser, a blank page and an example from somebody who’d actually use it.
+
+## Choose a starting point
+
+| What you need | Open this |
+|---|---|
+| A quick explanation for a colleague | [One-page overview (PDF)](downloads/OTAPS-Overview-v0.6.pdf) |
+| A walk through a review, with examples | [Reviewer’s handbook (PDF)](downloads/OTAPS-Handbook-v0.6.pdf) |
+| Somewhere to record evidence and follow up findings | [Assessment workbook (Excel)](downloads/OTAPS-Assessment-v0.6.xlsx) |
+| Something to circulate for discussion | [Editable report (Word)](downloads/OTAPS-Report-Template-v0.6.docx) or [completed fictional example (Word)](downloads/OTAPS-Board-Papers-v0.6.docx) |
+
+Download the file you want and save a private working copy. You can do a first review with just the report. The [pack notes](downloads/README.md) explain how the files fit together.
 
 ## Start with one real task
 
@@ -32,7 +43,7 @@ You can start with one example from the [profile guide](profiles/README.md), whe
 
 ## Take a copy
 
-If you’d like to work through a review away from GitHub, the [practical guide in one file](downloads/OTAPS-Practical-Review-Guide-v0.5.md) brings together the examples, profiles and worksheets. The [Claude Code plugin ZIP](downloads/OTAPS-Claude-Review-Plugin-v0.5.zip) is available separately if you only need the plugin.
+If you’d like to work through a review away from GitHub, the [practical guide in one file](downloads/OTAPS-Practical-Review-Guide-v0.6.md) brings together the examples, profiles and worksheets. The [Claude Code plugin ZIP](downloads/OTAPS-Claude-Review-Plugin-v0.6.zip) is available separately if you only need the plugin.
 
 ## AI-assisted assessments
 

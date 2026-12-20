@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:otaps:0.5.0:history",
+  "$id": "urn:otaps:0.6.0:history",
   "title": "OTAPS local or hosted development history snapshot",
   "oneOf": [
     {

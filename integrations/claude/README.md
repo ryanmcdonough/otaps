@@ -1,6 +1,6 @@
 # Open Technology Assurance for Professional Services
 
-**OTAPS · Claude Code companion · v0.5**
+**OTAPS · Claude Code companion · v0.6**
 
 You can use the review skill to work through the guide with Claude Code, or ask the read-only reviewer agent to help with a particular question. I’d start with the question somebody actually asked you, especially if you’re trying to establish which of several apparently conflicting decisions applies to the release you’re looking at.
 

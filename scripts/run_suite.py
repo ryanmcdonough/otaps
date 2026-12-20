@@ -90,7 +90,7 @@ def run(factory, target, reference=False, ids=None, profiles=None):
         unknown=set(ids)-{c['id'] for c in catalogue}
         if unknown:
             raise ValueError(f'Unknown case IDs: {sorted(unknown)}')
-    return dict(framework_version='0.5.0', fixture_version=fixture['fixture_version'],
+    return dict(framework_version='0.6.0', fixture_version=fixture['fixture_version'],
                 target=target, reference_model=reference,
                 generated_at=datetime.now(timezone.utc).isoformat(),
                 limitations=['Logical adapter observations only; manual surfaces and deployment assurance not established.'],
@@ -110,7 +110,7 @@ def main():
     if args.adapter and not args.target:
         parser.error('--target required with --adapter')
     factory=reference_factory(args.reference=='faulty') if args.reference else import_file(args.adapter).create_adapter
-    result=run(factory, 'synthetic-reference-'+args.reference+'@0.5.0' if args.reference else args.target,
+    result=run(factory, 'synthetic-reference-'+args.reference+'@0.6.0' if args.reference else args.target,
                reference=bool(args.reference), ids=args.case, profiles=args.profile)
     rendered=json.dumps(result,indent=2,allow_nan=False)+'\n'
     if args.output:

@@ -27,7 +27,7 @@ def case_catalogue():
     check({i.split('-')[1] for i in indexed}=={'MAT','POL','LIF','OUT','ACC','ENT','AUT','REG','OWN','SEP'},'Profile missing')
     legacy={c['id'] for p in (ROOT/'adoption-annex/controls').glob('*.yaml') for c in yaml_load(p)['controls']}
     fixture=yaml_load(ROOT/'assurance-suite/fixtures/firm.yaml')
-    check(fixture['fictional'] is True and fixture['fixture_version']=='0.5.0','Fixture status')
+    check(fixture['fictional'] is True and fixture['fixture_version']=='0.6.0','Fixture status')
     keys={'user':{x['id'] for x in fixture['users']},'doc':{x['id'] for x in fixture['documents']},
           'matter':{x['id'] for x in fixture['matters']},'client':{x['id'] for x in fixture['clients']}}
     keys['entity']={e['id'] for e in fixture['entities']}
@@ -133,7 +133,7 @@ def main():
         validate_review(json.loads(path.read_text()),cases,path.parent)
     plugin=ROOT/'integrations/claude'
     manifest=json.loads((plugin/'.claude-plugin/plugin.json').read_text())
-    check(manifest['version']=='0.5.0' and manifest['name']=='otaps','Plugin manifest')
+    check(manifest['version']=='0.6.0' and manifest['name']=='otaps','Plugin manifest')
     refs=plugin/'skills/review/references'
     for ref,origin in [('history-example.json','reviews/history-example.json'),('cases.yaml','assurance-suite/cases/cases.yaml'),('fixture.yaml','assurance-suite/fixtures/firm.yaml'),('review.schema.json','schemas/review.schema.json'),('manual.schema.json','schemas/manual.schema.json')]:
         check((refs/ref).read_bytes()==(ROOT/origin).read_bytes(),'Stale skill asset '+ref)

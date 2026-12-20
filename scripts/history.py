@@ -1,4 +1,4 @@
-"""OTAPS v0.5. Read-only observations for one authorised project. SPDX-License-Identifier: MIT"""
+"""OTAPS v0.6. Read-only observations for one authorised project. SPDX-License-Identifier: MIT"""
 import argparse
 from datetime import datetime, timezone
 import json
@@ -184,7 +184,7 @@ def github(repo, prs, issues, read=gh):
 
 def compare(before, after):
     if any(x.get("format")!="otaps-history-0.5" for x in (before,after)):
-        raise ValueError("Use v0.5 snapshots")
+        raise ValueError("Use otaps-history-0.5 snapshots")
     if before["source"] not in ("github","synthetic") or before["source"]!=after["source"] or before["repository"].lower()!=after["repository"].lower():
         raise ValueError("Compare two GitHub snapshots of the same project or two matching fictional snapshots")
     if instant(before["collected_at"])>=instant(after["collected_at"]):

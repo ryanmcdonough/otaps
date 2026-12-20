@@ -1,6 +1,6 @@
 # How much can you tell from a project’s history?
 
-**OTAPS · Engineering practices and development history · v0.5**
+**OTAPS · Engineering practices and development history · v0.6**
 
 If you gave me a pull request with ten commits, each five minutes apart, I could tell you with a fair degree of confidence that there were nine gaps of five minutes. I’d be on considerably shakier ground telling you how long it had taken somebody to build the feature.
 
